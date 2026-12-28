@@ -1,0 +1,299 @@
+
+/* ==============================
+   GENERAL SETTINGS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #F5F0E8;
+    color: #3D352F;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
+header {
+    width: 100%;
+    background-color: #EEE5D9;
+    border-bottom: 1px solid #DCCDBB;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #6B5545;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6B5545;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #A47D5B;
+}
+
+
+/* ==============================
+   HOME SECTION
+================================ */
+
+.home-section {
+    max-width: 1200px;
+    min-height: 78vh;
+    margin: auto;
+    padding: 80px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.home-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+.welcome {
+    color: #A47D5B;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.home-text h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+    color: #3D352F;
+}
+
+.home-text h1 span {
+    color: #A47D5B;
+}
+
+.home-text h2 {
+    font-size: 21px;
+    font-weight: 500;
+    color: #806B59;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 15px;
+    color: #75695E;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #80664F;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #5F4A39;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 1.5px solid #80664F;
+    color: #80664F;
+    padding: 11px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: #80664F;
+    color: white;
+}
+
+
+/* ==============================
+   PROFILE IMAGE
+================================ */
+
+.home-image {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-frame {
+    width: 350px;
+    height: 420px;
+    padding: 12px;
+    background-color: #E6D8C8;
+    border: 1px solid #D1BDA7;
+    border-radius: 180px 180px 12px 12px;
+    box-shadow: 0 12px 30px rgba(70, 50, 30, 0.12);
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    border-radius: 170px 170px 8px 8px;
+    background-color: #D8C7B5;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: #6B5545;
+}
+
+.image-placeholder span {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.image-placeholder p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.image-caption {
+    margin-top: 18px;
+    color: #806B59;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+/* ==============================
+   FOOTER
+================================ */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #EEE5D9;
+    color: #806B59;
+    font-size: 13px;
+    border-top: 1px solid #DCCDBB;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .home-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 25px;
+    }
+
+    .home-text {
+        max-width: 100%;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .image-frame {
+        width: 290px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .home-text h1 {
+        font-size: 40px;
+    }
+
+    .home-text h2 {
+        font-size: 18px;
+    }
+
+    .navbar {
+        padding: 18px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
